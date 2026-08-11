@@ -1,4 +1,4 @@
-# Hi there 👋, I am Waqas Ahmad
+# Hi 👋, I am Waqas Ahmad
 ### Also known as **Vickyprince92**
 
 Learning Modern, responsive, and interactive web experiences through practical tutorials and tips
